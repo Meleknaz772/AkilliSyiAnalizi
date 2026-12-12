@@ -1,0 +1,68 @@
+cd C:\Users\Mustafa Kaplan\Documents\NetBeansProjects\mnk-java; "JAVA_HOME=C:\\Program Files\\Apache NetBeans\\jdk" cmd /c "\"C:\\Program Files\\Apache NetBeans\\java\\maven\\bin\\mvn.cmd\" -Dexec.vmArgs= \"-Dexec.args=${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}\" \"-Dexec.executable=C:\\Program Files\\Apache NetBeans\\jdk\\bin\\java.exe\" -Dexec.mainClass=SayiAnalizi -Dexec.classpathScope=runtime -Dexec.appArgs= \"-Dmaven.ext.class.path=C:\\Program Files\\Apache NetBeans\\java\\maven-nblib\\netbeans-eventspy.jar\" --no-transfer-progress process-classes org.codehaus.mojo:exec-maven-plugin:3.6.3:exec"
+Scanning for projects...
+
+-----------------------< com.mycompany:mnk-java >-----------------------
+Building mnk-java 1.0-SNAPSHOT
+  from pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- resources:3.4.0:resources (default-resources) @ mnk-java ---
+skip non existing resourceDirectory C:\Users\Mustafa Kaplan\Documents\NetBeansProjects\mnk-java\src\main\resources
+
+--- compiler:3.15.0:compile (default-compile) @ mnk-java ---
+Nothing to compile - all classes are up to date.
+
+--- exec:3.6.3:exec (default-cli) @ mnk-java ---
+AKILLI SAYI ANALIZI
+Bitirmek icin 0 giriniz
+Sayi: 
+89
+Basamak sayisi: 2
+Mukemmel sayi degildir
+Asal sayidir
+Sayi: 
+56
+Basamak sayisi: 2
+Mukemmel sayi degildir
+Asal sayi degildir
+Sayi: 
+90
+Basamak sayisi: 2
+Mukemmel sayi degildir
+Asal sayi degildir
+Sayi: 
+2
+Basamak sayisi: 1
+Mukemmel sayi degildir
+Asal sayidir
+Sayi: 
+1
+Basamak sayisi: 1
+Mukemmel sayi degildir
+Asal sayi degildir
+Sayi: 
+8
+Basamak sayisi: 1
+Mukemmel sayi degildir
+Asal sayi degildir
+Sayi: 
+0
+SONUC RAPORU
+girilen sayi adedi: 6
+pozitif sayi adedi: 6
+negatif sayi adedi: 0
+tek sayi adedi: 2
+cift sayi adedi: 4
+asal sayi adedi: 2
+en buyuk sayi adedi: 8
+en kucuk sayi adedi: 1
+toplam: 246
+aritmetik ortalama: 41.0
+en buyuk ve en kucuk aras�ndaki fark: 7
+pozitif sayilarin ortalamas�: 41.0
+------------------------------------------------------------------------
+BUILD SUCCESS
+------------------------------------------------------------------------
+Total time:  51.557 s
+Finished at: 2026-12-12T17:51:20+03:00
+------------------------------------------------------------------------
